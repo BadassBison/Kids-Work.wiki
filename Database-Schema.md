@@ -91,7 +91,7 @@ Column Name | Date Type | Content
     "repeating": "daily",
     "deadline": "",
     "date_created"; "3/11/2019",
-    "date_updated": "5/8/2019",
+    "date_updated": "5/8/2019"
 }
 ```
 ***
@@ -126,12 +126,16 @@ Column Name | Date Type | Content
     "_id": "1",
     "parent": "Bison",
     "child": "Scout",
-    "amount": "5"
+    "amount": "5",
+    "date_created"; "4/11/2019",
+    "date_updated": "4/11/2019"
 }
 {
     "_id": "2",
     "parent": "Bison",
     "child": "Scout",
-    "amount": "3.50"
+    "amount": "3.50",
+    "date_created"; "5/3/2019",
+    "date_updated": "5/3/2019"
 }
 ```
