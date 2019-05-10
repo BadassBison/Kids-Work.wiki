@@ -13,6 +13,9 @@ Child Labor is an app for parent and children to use together. A means to make d
     * Approve pending chores (parent)
     * Complete chore (child)
     * Remove chore (parent)
+1. Profiles
+    * Parent
+    * Child
 1. Payouts CRUD
     * Make a payment to child (parent)
 1. Parent Dashboard
