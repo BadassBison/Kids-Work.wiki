@@ -1,1 +1,35 @@
-# Sample State
+```c#
+{
+    entities: { 
+        users: {
+            1: {
+                id: 1,
+                username: "scott",
+                name: "shawn"
+            }
+        },
+        children: {
+            1: {
+                id: 1,
+                name: "scout"
+            },
+            2: {
+                id: 2,
+                name: "skylar"
+            }
+        },
+        chores: {
+            1: {
+                
+            }
+        },
+        payouts: {
+            1: {
+                
+            }
+        },
+    ui: {},
+    errors: {},
+    session: {}
+}
+```       
