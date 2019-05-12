@@ -4,7 +4,7 @@ Column Name | Date Type | Content
 ------------|-----------|--------
 `id` | integer | primary key, auto increment
 `username` | string | not null
-`first_name` | string 
+`name` | string 
 `password_digest` | string | not null
 `session_token` | string | not null
 * index: username, unique 
@@ -16,7 +16,7 @@ const UserSchema = new Schema({
       type: String,
       required: true
     },
-    first_name: {
+    name: {
       type: String,
       required: true
     },
