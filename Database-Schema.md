@@ -10,45 +10,29 @@ Column Name | Date Type | Content
 * index: username, unique 
 
 ## `users` (Denormalized)
-```yml
-{
-    "_id": "1",
-    "username": "Bison",
-    "first_name": "Shawn",
-    "password_digest": "3489sjtkl4jts894ik5jt",
-    "session_token": "384s8if4jtiowj4tsgf98u4i",
-    "date_created": "5/12/2018",
-    "date_updated": "7/22/2018",
-    "children": [{
-         "_id": "2",
-         "username": "Scout",
-         "first_name": "Scout"
-    },{
-         "_id": "3",
-         "username": "Sky",
-         "first_name": "Sky"
-    }]
-}
-{
-    "_id": "2",
-    "username": "Scout",
-    "first_name": "Scout",
-    "password_digest": "3489sjtkl4jts894ik5jt",
-    "session_token": "384s8if4jtiowj4tsgf98u4i",
-    "date_created": "5/12/2018",
-    "date_updated": "7/22/2018",
-    "children": []
-}
-{
-    "_id": "3",
-    "username": "Sky",
-    "first_name": "Sky",
-    "password_digest": "3489sjtkl4jts894ik5jt",
-    "session_token": "384s8if4jtiowj4tsgf98u4i",
-    "date_created": "5/12/2018",
-    "date_updated": "7/22/2018",
-    "children": []
-}
+```javascript
+const UserSchema = new Schema({
+    username: {
+      type: String,
+      required: true
+    },
+    first_name: {
+      type: String,
+      required: true
+    },
+    children: {
+      type: Array,
+      required: true
+    },
+    password_digest: {
+      type: String,
+      required: true
+    },
+    date: {
+      type: Date,
+      default: Date.now
+    }
+})
 ```
 ***
 
@@ -59,40 +43,54 @@ Column Name | Date Type | Content
 `title` | string | not null
 `body` | text | not null
 `amount` | float | not null
+`deadline` | date 
 `parent_id` | integer | not null
 `child_id` | integer
 `repeating` | string | default: one-time
-`deadline` | date 
+`priority` | boolean | default: false
 * index: child_id, parent_id
 * Foreign Key: `child_id` belongs to users
 * Foreign Key: `parent_id` belongs to users 
 
 ## `chores` (Denormalized)
-```yml
-{
-    "_id": "1",
-    "title": "clean room",
-    "body": ["make bed", "pick up toys"],
-    "amount": "1.25",
-    "parent": "Bison",
-    "child": "Scout",
-    "repeating": "daily",
-    "deadline": "",
-    "date_created"; "3/11/2019",
-    "date_updated": "5/8/2019",
-}
-{
-    "_id": "2",
-    "title": "Do baby stuff",
-    "body": ["smile", "play"],
-    "amount": "0",
-    "parent": "Bison",
-    "child": "Sky",
-    "repeating": "daily",
-    "deadline": "",
-    "date_created"; "3/11/2019",
-    "date_updated": "5/8/2019"
-}
+```javascript
+const ChoreSchema = new Schema({
+    title: {
+      type: String,
+      required: true
+    },
+    body: {
+      type: String,
+      required: true
+    },
+    amount: {
+      type: Numbers,
+      required: true
+    },
+    deadline: {
+      type: Date
+    },
+    parent: {
+      type: Schema.Types.ObjectId
+      ref: 'users'
+    },
+    child: {
+      type: Schema.Types.ObjectId
+      ref: 'users'
+    },
+    repeating: {
+      type: String,
+      default: "one-time"
+    },
+    priority: {
+      type: Boolean,
+      default: false
+    }
+    date: {
+      type: Date,
+      default: Date.now
+    }
+})
 ```
 ***
 
@@ -121,21 +119,22 @@ Column Name | Date Type | Content
 * Foreign Key: `child_id` belongs to users
 
 ## `payouts` (Denormalized)
-```yml
-{
-    "_id": "1",
-    "parent": "Bison",
-    "child": "Scout",
-    "amount": "5",
-    "date_created"; "4/11/2019",
-    "date_updated": "4/11/2019"
-}
-{
-    "_id": "2",
-    "parent": "Bison",
-    "child": "Scout",
-    "amount": "3.50",
-    "date_created"; "5/3/2019",
-    "date_updated": "5/3/2019"
-}
+```javascript
+const PayoutSchema = new Schema({
+    parent: {
+      type: Schema.Types.ObjectId,
+      required: true
+    },
+    child: {
+      type: Schema.Types.ObjectId,
+      required: true
+    },
+    amount: {
+      type: Numbers,
+      required: true
+    },
+    date: {
+      type: Date,
+      default: Date.now
+    }
 ```
