@@ -7,3 +7,4 @@ Welcome to the Child-Labor wiki!
 * [Database Schema](https://github.com/BadassBison/Child-Labor/wiki/Database-Schema)
 * [Frontend Routes and Components](https://github.com/BadassBison/Child-Labor/wiki/Frontend-Routes-and-Components)
 * [Backend Routes](https://github.com/BadassBison/Child-Labor/wiki/Backend-Routes)
+* [Sample State](https://github.com/BadassBison/Child-Labor/wiki/Sample-State)
