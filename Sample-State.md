@@ -1,7 +1,7 @@
 ```c#
 {
     entities: { 
-        users: {
+        family: {
             1: {
                 id: 1,
                 familyName: "scott",
