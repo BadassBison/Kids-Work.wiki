@@ -30,6 +30,11 @@
         },
     ui: {},
     errors: {},
-    session: {}
+    session: {
+        id: 2,
+        firstName: "Shawn",
+        familyName: "Scott",
+        isParent: true
+    }
 }
 ```       
