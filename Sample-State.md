@@ -20,7 +20,10 @@
         },
         chores: {
             1: {
-                
+                id: 1,
+                title: "do work",
+                body: "work harder",
+                amount: 5
             }
         },
         payouts: {
