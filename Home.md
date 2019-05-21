@@ -15,3 +15,5 @@ Welcome to the Child-Labor wiki!
 * Fix routing to not allow splash page when logged in
 * Improve styling of dashboard
 * Implement photo uploads for completed chores
+* Add additional seed data
+* Remove hard coded seed data in parent table
