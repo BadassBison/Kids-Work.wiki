@@ -10,7 +10,7 @@ Welcome to the Child-Labor wiki!
 * [Sample State](https://github.com/BadassBison/Child-Labor/wiki/Sample-State)
 
 
-# Team Chores:
+## Team Chores:
 
 * Fix routing to not allow splash page when logged in
 * Improve styling of dashboard
