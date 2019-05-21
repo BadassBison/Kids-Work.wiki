@@ -17,3 +17,4 @@ Welcome to the Child-Labor wiki!
 * Implement photo uploads for completed chores
 * Add additional seed data
 * Remove hard coded seed data in parent table
+* Add favicon & change app title
