@@ -18,3 +18,4 @@ Welcome to the Child-Labor wiki!
 * Add additional seed data
 * Remove hard coded seed data in parent table
 * Add favicon & change app title
+* Improve styling for create chore dropdown
