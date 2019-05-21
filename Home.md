@@ -8,3 +8,10 @@ Welcome to the Child-Labor wiki!
 * [Frontend Routes and Components](https://github.com/BadassBison/Child-Labor/wiki/Frontend-Routes-and-Components)
 * [Backend Routes](https://github.com/BadassBison/Child-Labor/wiki/Backend-Routes)
 * [Sample State](https://github.com/BadassBison/Child-Labor/wiki/Sample-State)
+
+
+# Team Chores:
+
+* Fix routing to not allow splash page when logged in
+* Improve styling of dashboard
+* Implement photo uploads for completed chores
