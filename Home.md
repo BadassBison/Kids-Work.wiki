@@ -16,4 +16,3 @@ Welcome to the Kids Work wiki!
 * Improve styling of dashboard
 * Implement photo uploads for completed chores
 * Add additional seed data
-* Improve styling for create chore dropdown
