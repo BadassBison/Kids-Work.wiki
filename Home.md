@@ -1,6 +1,6 @@
-Welcome to the Child-Labor wiki!
+Welcome to the Kids Work wiki!
 
-# Child Labor Design Documents
+# Kids Work Design Documents
 ***
 
 * [MVP List](https://github.com/BadassBison/Child-Labor/wiki/MVP-List)
