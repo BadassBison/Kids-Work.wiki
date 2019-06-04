@@ -12,7 +12,8 @@ Welcome to the Kids Work wiki!
 
 ## Team Chores:
 
-* Fix routing to not allow splash page when logged in
+* Fix routing to not allow splash page when logged in - Shawn
 * Improve styling of dashboard
 * Implement photo uploads for completed chores
 * Add additional seed data
+* Demo login - Sean
