@@ -16,5 +16,4 @@ Welcome to the Child-Labor wiki!
 * Improve styling of dashboard
 * Implement photo uploads for completed chores
 * Add additional seed data
-* Remove hard coded seed data in parent table
 * Improve styling for create chore dropdown
